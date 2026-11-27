@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>株式会社ギミック | GIMMICK Co., Ltd.</title>
+<meta name="description" content="株式会社ギミックは、AIを活用したアプリ開発・システム開発を行う会社です。GIMMICK Co., Ltd. develops AI-powered apps and systems.">
+<style>
+  :root{
+    --ink:#1a1a1a; --sub:#666; --line:#e6e6e6; --bg:#fafaf8; --accent:#d32f2f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Hiragino Sans","Yu Gothic","Noto Sans JP",system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.8;font-size:16px}
+  a{color:inherit}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+  header{border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;height:68px}
+  .logo{font-weight:700;letter-spacing:.12em;font-size:18px}
+  .logo span{color:var(--accent)}
+  nav a{font-size:13px;margin-left:24px;text-decoration:none;color:var(--sub)}
+  nav a:hover{color:var(--ink)}
+  .hero{padding:110px 0 90px;background:var(--bg)}
+  .hero h1{font-size:clamp(30px,5vw,48px);line-height:1.3;font-weight:700;letter-spacing:.02em}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero p{margin-top:20px;color:var(--sub);max-width:560px}
+  .hero .en{font-size:14px;margin-top:8px}
+  section{padding:80px 0;border-bottom:1px solid var(--line)}
+  .label{font-size:12px;letter-spacing:.2em;color:var(--accent);font-weight:700}
+  h2{font-size:26px;margin:6px 0 32px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+  .card{border:1px solid var(--line);border-radius:10px;padding:28px}
+  .card h3{font-size:17px;margin-bottom:8px}
+  .card p{font-size:14px;color:var(--sub)}
+  .card .en{font-size:13px;margin-top:10px;color:#888}
+  .app{display:flex;gap:32px;align-items:center;flex-wrap:wrap}
+  .app-icon{width:120px;height:120px;border-radius:28px;background:linear-gradient(135deg,#d32f2f,#ff7043);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:15px;letter-spacing:.05em;flex-shrink:0}
+  .app h3{font-size:22px}
+  .badge{display:inline-block;font-size:12px;border:1px solid var(--accent);color:var(--accent);border-radius:99px;padding:2px 12px;margin-left:8px;vertical-align:middle}
+  .app p{color:var(--sub);margin-top:8px;max-width:560px}
+  table{width:100%;border-collapse:collapse;font-size:15px}
+  th,td{text-align:left;padding:16px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{width:28%;color:var(--sub);font-weight:500}
+  td small{display:block;color:#888;font-size:13px}
+  .todo{background:#fff4d6;padding:0 4px;border-radius:3px}
+  .contact a.btn{display:inline-block;margin-top:8px;background:var(--ink);color:#fff;text-decoration:none;padding:14px 28px;border-radius:8px;font-size:15px}
+  footer{padding:40px 0;font-size:12px;color:#999;text-align:center}
+  @media(max-width:600px){nav{display:none}section{padding:60px 0}.hero{padding:80px 0 60px}th{width:36%}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo">GIMMICK<span>.</span></div>
+    <nav>
+      <a href="#business">事業内容</a>
+      <a href="#app">アプリ</a>
+      <a href="#company">会社概要</a>
+      <a href="#contact">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>AIで、<br>「わからない」を<em>なくす</em>。</h1>
+    <p>株式会社ギミックは、AIを活用したアプリとシステムを開発する会社です。<br>はじめての場所でも、だれもが迷わず過ごせる体験をつくります。</p>
+    <p class="en">GIMMICK Co., Ltd. builds AI-powered apps and systems that help people feel at home anywhere.</p>
+  </div>
+</div>
+
+<section id="business">
+  <div class="wrap">
+    <div class="label">BUSINESS</div>
+    <h2>事業内容</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>アプリ開発</h3>
+        <p>訪日外国人や一般の方向けに、AIを使ったiPhoneアプリを企画・開発・販売しています。</p>
+        <p class="en">Consumer iPhone apps powered by AI, for visitors to Japan and everyday users.</p>
+      </div>
+      <div class="card">
+        <h3>システム開発</h3>
+        <p>店舗や施設向けに、業務や接客を支えるシステムを開発しています。</p>
+        <p class="en">Custom systems that support operations and customer service for shops and facilities.</p>
+      </div>
+      <div class="card">
+        <h3>AIサイネージ</h3>
+        <p>来店客と会話で案内する、会話型AIサイネージを開発しています。</p>
+        <p class="en">Conversational AI signage that guides visitors in stores and public spaces.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="app">
+  <div class="wrap">
+    <div class="label">OUR APP</div>
+    <h2>アプリ</h2>
+    <div class="app">
+      <div class="app-icon">JapanHow</div>
+      <div>
+        <h3>JapanHow<span class="badge">Coming soon</span></h3>
+        <p>券売機、メニュー、看板など、旅行中に困ったものを撮るだけ。AIが「これは何か」と「次にどうすればいいか」を教えてくれる、訪日旅行者のためのガイドアプリです。</p>
+        <p class="en" style="font-size:14px;color:#888">Snap a ticket machine, a menu or a sign — JapanHow tells you what it is and what to do next. Your AI guide for traveling in Japan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="company">
+  <div class="wrap">
+    <div class="label">COMPANY</div>
+    <h2>会社概要</h2>
+    <table>
+      <tr><th>会社名</th><td>株式会社ギミック<small>GIMMICK Co., Ltd.</small></td></tr>
+      <tr><th>代表者</th><td>代表取締役 湯本 健司<small>Kenji Yumoto, CEO</small></td></tr>
+      <tr><th>所在地</th><td>〒101-0021 東京都千代田区外神田2-12-12 五島ビル4F<small>Goto Bldg. 4F, 2-12-12 Sotokanda, Chiyoda-ku, Tokyo 101-0021, Japan</small></td></tr>
+      <tr><th>設立</th><td>2024年3月<small>Established March 2024</small></td></tr>
+      <tr><th>事業内容</th><td>アプリ開発・販売、システム開発、AIサイネージの開発</td></tr>
+      <tr><th>お問い合わせ</th><td><a href="mailto:info@gimmick-corp.com">info@gimmick-corp.com</a></td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="label">CONTACT</div>
+    <h2>お問い合わせ</h2>
+    <p>アプリやシステム開発に関するご相談は、メールでお気軽にお問い合わせください。</p>
+    <p style="font-size:14px;color:#888">For inquiries, please contact us by email.</p>
+    <a class="btn" href="mailto:info@gimmick-corp.com">info@gimmick-corp.com</a>
+  </div>
+</section>
+
+<footer>
+  © 2026 GIMMICK Co., Ltd.
+</footer>
+
+</body>
+</html>
